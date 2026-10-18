@@ -1,0 +1,7 @@
+{
+  "name": "Shiva Ranjani Speech and Hearing Clinic",
+  "description": "Comprehensive clinic management and customer portal for Shiva Ranjani Speech and Hearing Clinic, featuring test appointment booking (PTA, IA, BERA), hearing aid purchases, battery supplies, device servicing, and admin revenue dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
